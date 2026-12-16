@@ -1,9 +1,13 @@
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-team.svg)](https://stand-with-ukraine.pp.ua)
 
-Spinning-disk Setup for Live-cell Imaging
+Spinning-disk setup for live-cell imaging
 ==================================
 
-_Kyiv, Ukraine_
+_Fluorescence Imaging Laboratory, Kyiv, Ukraine_
+
+> [!IMPORTANT]
+>
+> Imaging setup is currently under development
 
 Setup based on Olympus IX81 inverted microscope & Perkin Elmer Evotec Opera High Content Screening Machine
 
